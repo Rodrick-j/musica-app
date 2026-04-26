@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+yt-dlp
+spotipy
+google-api-python-client
+python-dotenv
+aiofiles
+httpx
+gunicorn
